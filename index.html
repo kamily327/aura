@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Beauty</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<style>
+    .font-sans {
+        font-family: sans-serif;
+    }
+    .shadow-uniform {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.20);
+}
+</style>
+
+<body>
+    <header class=" p-4 flex gap-3 md:justify-around w-full mx-auto items-center justify-around fixed z-50 bg-white">
+        <div class="logo">
+            <h1 class="font-bold text-[2rem] text-black/95">Aura<span
+                    class="text-pink-600 text-[2rem] font-bold">Beauty</span></h1>
+        </div>
+
+
+        <nav class="hidden md:flex">
+
+            <ul class="flex gap-4 items-center         ">
+                <li><a href="" class="hover:text-pink-500 transition duration-300 text-white">Home</a></li>
+                <li><a href="#about-us" class="hover:text-pink-500 transition duration-300">Sobre</a></li>
+                <li><a href="" class="hover:text-pink-500 transition duration-300">Serviço</a></li>
+                <li><a href="" class="hover:text-pink-500 transition duration-300">Galeria</a></li>
+                <li><a href="" class="hover:text-pink-500 transition duration-300">Depoimentos</a></li>
+                <li><a href="" class="hover:text-pink-500 transition duration-300">Contato</a></li>
+            </ul>
+
+        </nav>
+
+        <button>
+            <a href="https://wa.me/5511961574616?text=Olá,%20gostaria%20de%20agendar%20um%20horário%20para%20fazer%20o%20cabelo.%20Poderia%20me%20informar%20as%20disponibilidades?
+            " class="bg-pink-300 p-3 text-[0.9rem] font-bold uppercase rounded-full hover:bg-pink-200 transition duration-300 md:flex hidden">Agende
+                seu Horário</a></button>
+<nav id="menu-mobile" class="md:hidden flex relative">
+  <button class="md:hidden text-3xl font-bold text-pink-600 transition-transform duration-300 ease-in-out transform hover:scale-105" id="symbol">
+    &#9776;
+  </button>
+
+  <button id="close-menu" class="hidden text-3xl font-bold text-pink-400 md:hidden transition-transform duration-300 ease-in-out transform hover:scale-105">
+    X
+  </button>
+
+  <ul class="flex gap-4 flex-col items-center fixed bg-pink-200 z-10 hidden w-screen top-0 right-0 p-4 top-20  text-pink-800 text-[1.1rem] text-center" id="menu">
+    <li><a href="" class="hover:text-pink-500 transition duration-300">Home</a></li>
+    <li><a href="#about-us" class="hover:text-pink-500 transition duration-300">Sobre</a></li>
+    <li><a href="#services" class="hover:text-pink-500 transition duration-300">Serviço</a></li>
+    <li><a href="#gallery" class="hover:text-pink-500 transition duration-300">Galeria</a></li>
+    <li><a href="#depoiment" class="hover:text-pink-500 transition duration-300">Depoimentos</a></li>
+    <li><a href="#contato" class="hover:text-pink-500 transition duration-300">Contato</a></li>
+  </ul>
+</nav>
+
+    </header>
+
+
+
+    <main>
+        <section id="hero ">
+            <div class="hero bg-[url('./img/banner.jpg')] w-full bg-center bg-cover  relative "
+                style=" height:100dvh;">
+                <div class="absolute inset-0 h-full bg-black/60"></div>
+
+                <div
+                    class="text-white relative flex flex-col justify-center items-center max-w-xl md:max-w-6xl h-full px-4 text-center leading-relaxed mx-auto gap-5">
+                    <p class="text-pink-500 font-bold text-7xl">Bem-vinda ao Aura Beauty
+                    </p>
+
+                    <p class="md:text-2xl">onde a sua beleza é com cuidado, estilo e sofisticação, você
+                        merece se sentir radiante, valorizada e poderosa todos os dias.</p>
+                    <div class="mt-[15px]">
+                        <a href="https://wa.me/5511961574616?text=Olá,%20gostaria%20de%20agendar%20um%20horário%20para%20fazer%20o%20cabelo.%20Poderia%20me%20informar%20as%20disponibilidades?
+                        " class="inline-block bg-pink-300 text-[1.2rem]
+                    font-bold  rounded-full hover:bg-pink-200 hover:text-pink-400 transition duration-400 font-sans p-3 transform    hover:scale-105">Agende
+                            pelo WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="about-us" class="bg-pink-100 px-10 py-20">
+
+            <div class="flex items-center max-w-[1000px] mx-auto flex-col md:flex-row mt-[30px]">
+                <div class="max-w-xl mx-auto ">
+                    <h2 class="font-bold text-4xl font-sans">Sobre a <span class="text-pink-600">Aura Beauty</span></h2>
+
+                    <p class="font-sans">Na Aura Beauty, acreditamos que a beleza vai muito além da aparência é uma
+                        expressão da sua essência.Com mais de 15 anos de experiência no mercado da beleza, criamos um
+                        espaço onde cada cliente é acolhida com carinho, respeito e profissionalismo, recebendo
+                        tratamentos que valorizam não só sua imagem, mas também sua autoestima</p>
+                    <p class="py-4">Oferecemos serviços com alto padrão de qualidade, desde cuidados com cabelo e pele
+                        até experiências completas de bem-estar. Nossa equipe é apaixonada por realçar a beleza natural
+                        de cada mulher, com sofisticação, estilo e aquele toque único que só a Aura tem</p>
+
+
+
+                    <div class="dados flex justify-between pb-5 mb:p-10">
+                        <div class="flex flex-col">
+                            <span class="text-center text-3xl  text-pink-500 font-bold">15+</span>
+                            <span class="font-sans text-center">Anos de experiências</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-center text-3xl  text-pink-500 font-bold">10000+</span>
+                            <span class="font-sans text-center">Clientes satisfeitos</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-center text-3xl  text-pink-500 font-bold">10</span>
+                            <span class="font-sans text-center">Cabeleleiras especialistas</span>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+                <div>
+                    <img src="./img/img-about-us.jpg" alt="" class="md:w-[300px] rounded-[50px]">
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+        <section id="services" class="bg-white py-20 px-6 ">
+            <div class="max-w-6xl mx-auto text-center ">
+                <h2 class="text-4xl font-bold mb-6 font-sans text-black/70">Nossos Serviços</h2>
+                <p class="text-gray-700 max-w-2xl mx-auto mb-12">
+                        Especializadas em cuidados capilares, oferecemos um atendimento personalizado com técnicas modernas para valorizar sua beleza natural.
+                </p>
+                   
+     
+
+                      <div class="grid grid-cols-1 md:grid-cols-[repeat(auto-fit,_minmax(300px,_1fr))] gap-5">
+
+                     <div class=" p-6 rounded-lg shadow-lg shadow-pink-100 hover:shadow-xl transition md:w-[350px] w-full h-[180px]  ">
+                          <h3 class="text-xl font-semibold mb-2 text-pink-600">Corte Feminino</h3>
+                          <p class="font-sans text-center text-[0.9rem]">Cortes modernos e personalizados que valorizam o seu estilo e a sua identidade.</p>
+
+                          
+                          <div class="price flex justify-between items-center pt-3">
+                           <div class="price">
+                             <p class="font-bold text-pink-500 text-[1.2rem]">R$80,00</p>
+                           </div>
+
+                    <div>
+                             <p class="text-pink-400">A partir de</p>
+                         </div>
+
+                    
+                          </div>
+                         
+                    </div>
+
+
+
+
+                      <div class="p-6 rounded-lg shadow-lg shadow-pink-100 hover:shadow-xl transition md:w-[350px] w-full h-[180px] ">
+                          <h3 class="text-xl font-semibold mb-2 text-pink-600">Coloração</h3>
+                          <p class="font-sans text-center text-[0.9rem]">Transforme seu visual com colorações vibrantes, naturais ou mechas sutis.</p>
+
+                          
+                          <div class="price flex justify-between items-center pt-3">
+                           <div class="price">
+                             <p class="font-bold text-pink-500 text-[1.2rem]">R$90,00</p>
+                           </div>
+
+                    <div>
+                             <p class="text-pink-400">A partir de</p>
+                         </div>
+
+                    
+                          </div>
+                         
+                    </div>
+
+
+                      <div class="p-6 rounded-lg shadow-lg hover:shadow-xl transition md:w-[330px] w-full h-[180px] shadow-pink-100 ">
+                          <h3 class="text-xl font-semibold mb-2 text-pink-600">Hidratação e Tratamentos</h3>
+                          <p class="font-sans text-center text-[0.9rem]">Cuidados profundos para restaurar a saúde, o brilho e a maciez dos seus fios.</p>
+
+                          
+                          <div class="price flex justify-between items-center pt-3">
+                           <div class="price">
+                             <p class="font-bold text-pink-500 text-[1.2rem]">R$95,00</p>
+                           </div>
+
+                    <div>
+                             <p class="text-pink-400">A partir de</p>
+                         </div>
+
+                    
+                          </div>
+                         
+                    </div>
+            <div class="shadow-lg p-6 rounded-lg shadow-pink-100 hover:shadow-xl transition md:w-[330px] w-full h-[180px]">
+            <h3 class="text-xl font-semibold mb-2 text-pink-600">Progressiva sem Formol</h3>
+            <p class="font-sans text-center text-[0.9rem]">Tratamento alinhador sem formol que reduz o frizz e melhora a textura dos fios</p>
+           <div class="price flex justify-between items-center pt-3">
+                    <div class="price">
+                    <p class="font-bold text-pink-500 text-[1.2rem]">R$120,00</p>
+                           </div>
+
+                    <div>
+                             <p class="text-pink-400">A partir de</p>
+                         </div>
+
+                    
+                          </div>
+                         
+                    </div>
+
+
+
+               <div class="shadow-lg shadow-pink-100  p-6 rounded-lg hover:shadow-xl transition md:w-[330px] w-full h-[180px]">
+                          <h3 class="text-xl font-semibold mb-2 text-pink-600">Progressiva com Formol</h3>
+                          <p class="font-sans text-center text-[0.9rem]">Alisamento duradouro com brilho intenso e fios disciplinados por muito mais tempo.</p>
+
+                          
+                          <div class="price flex justify-between items-center pt-3">
+                           <div class="price">
+                             <p class="font-bold text-pink-500 text-[1.2rem]">R$199,00</p>
+                           </div>
+
+                    <div>
+                             <p class="text-pink-400">A partir de</p>
+                         </div>
+
+                    
+                          </div>
+                         
+                    </div>
+
+
+
+
+                    <div class="bg- p-6 rounded-lg shadow-lg shadow-pink-100 hover:shadow-xl transition md:w-[330px] w-full h-[180px]">
+                          <h3 class="text-xl font-semibold mb-2 text-pink-600">Botox Capilar</h3>
+                          <p class="font-sans text-center text-[0.9rem]    ">Recupera a força dos fios, sela as pontas e reduz o frizz com hidratação intensa.</p>
+
+                          
+                          <div class="price flex justify-between items-center pt-3">
+                           <div class="price">
+                             <p class="font-bold text-pink-500 text-[1.2rem]">R$99,99</p>
+                           </div>
+
+                    <div>
+                             <p class="text-pink-400">A partir de</p>
+                         </div>
+
+                    
+                          </div>
+                         
+                 
+                    
+                </div>
+            </div>
+            </div>
+
+        </section>
+
+
+
+        <section id="gallery" class="py-10">
+               <div class="max-w-6xl mx-auto text-center mt-13 ">
+                <h2 class="text-4xl font-bold mb-4 font-sans text-black/70">Nossos Trabalhos</h2>
+                <p class="text-gray-700 max-w-2xl mx-auto mb-12">
+                       Do brilho ao alinhamento dos fios veja na prática como nossos tratamentos realçam a beleza de cada cabelo.
+                </p>
+
+
+
+
+
+                <div class="grid md:grid-cols-[repeat(auto-fit,_minmax(300px,_1fr))]  grid-cols-1 gap-5 max-w-[1100px] mx-auto gap-x-0 ">
+                     <!-- Imagens do resultado -->
+
+         
+                
+
+                     <div class="img relative group w-[280px] mx-auto">
+                        <div class="absolute inset-0  group-hover:bg-black/60 z-10 transition duration-600"></div>
+                           <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 z-50 text-white transition duration-600 gap-2">
+                           <a href="#" class="font-semibold">Ver trabalhos <i class="fas fa-eye"></i></a>
+                            </div>
+                         <img src="./img/tra01.jpg" alt="" class="rounded-md w-[280px] md:w-full h-auto md:max-h-[390px] object-cover mx-auto  ">
+                     </div>
+
+
+               
+                     <div class="img relative group  w-[280px] mx-auto">
+                        <div class="absolute inset-0  group-hover:bg-black/60 z-10 transition duration-600""></div>
+                           <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 z-50 text-white transition duration-600 gap-2">
+                                <a href="#" class="font-semibold">Ver trabalhos <i class="fas fa-eye"></i></a>
+                            </div>
+                         <img src="./img/tra02.jpg" alt="" class="rounded-md w-[280px] md:w-full h-auto md:max-h-[390px] object-cover mx-auto ">
+                     </div>
+
+
+
+                   
+                     <div class="img relative group w-[280px] mx-auto ">
+                        <div class="absolute inset-0  group-hover:bg-black/60 z-10 transition duration-600""></div>
+                           <div class="absolute inset-0 flex items-center justify-center opacity-0  group-hover:opacity-100 z-50 text-white transition duration-600 gap-2">
+                                  <a href="#" class="font-semibold">Ver trabalhos <i class="fas fa-eye"></i></a>
+                            </div>
+                         <img src="./img/tra03.jpg" alt="" class="rounded-md w-[280px] md:w-full h-auto md:max-h-[390px] object-cover mx-auto ">
+                     </div>
+
+
+
+
+
+                  
+                     <div class="img relative group w-[280px] mx-auto">
+                        <div class="absolute inset-0  group-hover:bg-black/60 z-10 transition duration-600""></div>
+                           <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 z-50 text-white transition duration-600 gap-2">
+                                      <a href="#" class="font-semibold">Ver trabalhos <i class="fas fa-eye"></i></a>
+                            </div>
+                         <img src="./img/tra04.jpg" alt="" class="rounded-md w-[280px] md:w-full h-auto md:max-h-[390px] object-cover mx-auto ">
+                     </div>
+
+
+
+
+                  
+                     <div class="img relative group w-[280px] mx-auto ">
+                        <div class="absolute inset-0  group-hover:bg-black/60 z-10 transition duration-600""></div>
+                           <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 z-50 text-white transition duration-600 gap-2">
+                              <a href="#" class="font-semibold">Ver trabalhos <i class="fas fa-eye"></i></a>
+                            </div>
+                         <img src="./img/tra05.jpg" alt="" class="rounded-md w-[280px] md:w-full h-auto md:max-h-[390px] object-cover mx-auto ">
+                     </div>
+
+
+
+
+                   
+                     <div class="img relative group w-[280px] mx-auto">
+                        <div class="absolute inset-0  group-hover:bg-black/60 z-10 transition duration-600""></div>
+
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 z-50 text-white transition duration-600 gap-2">
+                                <a href="#" class="font-semibold">Ver trabalhos <i class="fas fa-eye"></i></a>
+                            </div>
+
+                         <img src="./img/tra06.jpg" alt="" class="rounded-md w-[280px] md:w-full h-auto md:max-h-[390px] object-cover mx-auto ">
+                     </div>
+
+                 
+
+                </div>
+        </section>
+
+        <section id="depoiment"      class="depoimento max-w-[1100px] mx-auto mt-13 py-20 px-4">
+
+            <h2 class="font-semibold text-4xl md:text-5xl text-center mb-15 text-black/70">Nossos Depoimentos</h2>
+             <div class="depoimento-content w-full md:max-w-3xl p-5 md:px-10 text-center flex flex-col justify-center items-center mx-auto gap-3 shadow-uniform rounded-xl">
+                <img src="./img/depoimento-1.png" alt="" class="w-[70px] img-de">
+                <p class="mensagem ">Simplesmente amei o atendimento! Desde o primeiro contato, tudo foi feito com muito cuidado e carinho. Recomendo de olhos fechados!</p>
+                <p class="nome font-semibold text-pink-600">Adriana L</p>
+              <div class="flex gap-2 mt-4">
+                   <button class="bl1 bg-pink-600 after:bg-red-900 w-[15px] h-[15px] rounded-full cursor-pointer hover:bg-pink-300 ransition duration-300"></button>
+                   <button class="bg-pink-600 hover:bg-pink-300 bl2 w-[15px] h-[15px] rounded-full cursor-pointer ransition duration-300"></button>
+                    <button class="bg-pink-600 bl3 w-[15px] h-[15px] rounded-full cursor-pointer hover:bg-pink-300 transition duration-300"></button>
+              </div>
+             </div>
+        </section>
+
+        <section class="py-20 mt-13">
+          <div>
+                     <div class="text-center mb-4" id="contato">
+                         <h2 class="font-semibold  text-4xl md:text-5xl text-black/60 mb-2">Nossa Localização</h2>
+                          <p class="mb-15">Venha nos conhecer! Aqui, seu visual é cuidado com carinho e profissionalismo.</p>
+                   </div>
+               
+
+                 <div class="grid md:grid-cols-[repeat(auto-fit,_minmax(400px,_1fr))]  grid-cols-1  gap-5 px-5">
+                     <div class=" w-full px-10 flex flex-col gap-5 py-10 shadow-xl rounded-xl ">
+                          <div class="end">
+                         <h3 class="font-semibold text-2xl text-pink-500">Endereço</h3>
+                         <p class="text-black/60">Rua Exemplo, 456</p>
+                         <p class="text-black/60">Bairro Exemplo, Cidade Exemplo</p>
+                         <p class="text-black/60">Estado, CEP 12345-678</p>
+                          </div>
+
+                          <div class="contato" >
+                             <h3 class="font-semibold text-2xl text-pink-500 " ">Contato</h3>
+                             <p class="text-black/70">(11) 88888-8888</p>
+                             <p class="border-b border-pink-300 pb-2 text-black/70">WhatsApp: (11) 88888-8888 </p>
+                          </div>
+
+                          <div class="hor">
+                             <h3 class="text-[1.3rem] text-pink-500 font-semibold">Horário de Funcionamento</h3>
+                             <p class="text-black/60">Segunda a Sexta: 9h - 20h</p>
+                             <p class="text-black/60">Sabado: 9h - 15h</p>
+                             <p class="text-black/60">Domingo:<span class="text-pink-500"> Fechado</span></p>
+                          </div>
+
+
+
+                          <div>
+                             <button class="w-full bg-pink-500 rounded-full p-3 text-white font-semibold cursor-pointer transition duration-400 hover:opacity-[0.7]">Agendar pelo WhatsApp</button>
+                          </div>
+                     </div>
+
+                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14631.830917451058!2d-46.582021699281825!3d-23.534022711094547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5ee7acdd50f5%3A0x3eeaf24eff368507!2zVGF0dWFww6ksIFPDo28gUGF1bG8gLSBTUA!5e0!3m2!1spt-BR!2sbr!4v1754704557734!5m2!1spt-BR!2sbr" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                 </div>
+          </div>
+        </section>
+
+
+
+
+    </main>
+<footer class="bg-pink-50 border-t border-pink-400 py-10 mt-20 text-pink-800 pb-0 ">
+  <div class="flex flex-col md:flex-row justify-around  gap-10 px-6 ">
+
+    <div >
+      <h3 class="text-2xl font-bold text-pink-500">AuraBeauty</h3>
+      <p class="mt-2 max-w-sm">Cuidando da sua beleza com carinho, estilo e sofisticação.</p>
+
+      <div class="icon flex gap-4 py-5 text-2xl">
+        <i class="fab fa-facebook-f cursor-pointer hover:text-pink-500 bg-pink-200 rounded-[50%] p-2 w-[40px] text-center text-[1.1rem] transition duration-300"></i>
+        <i class="fab fa-whatsapp cursor-pointer hover:text-pink-500 bg-pink-200 rounded-[50%] p-2 w-[40px] text-center text-[1.1rem] transition duration-300"></i>
+        <i class="fab fa-instagram cursor-pointer hover:text-pink-500 bg-pink-200 rounded-[50%] p-2 w-[40px] text-center text-[1.1rem] transition duration-300"></i>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-16 md:text-left">
+
+      <div>
+        <h4 class="font-semibold mb-4 text-xl">Links Rápidos</h4>
+        <ul>
+          <li class="mb-2"><a href="" class="hover:text-pink-500 transition duration-300">Home</a></li>
+          <li class="mb-2"><a href="#about-us" class="hover:text-pink-500 transition duration-300">Sobre</a></li>
+          <li class="mb-2"><a href="" class="hover:text-pink-500 transition duration-300 ">Serviço</a></li>
+          <li class="mb-2"><a href="" class="hover:text-pink-500 transition duration-300 ">Galeria</a></li>
+          <li class="mb-2"><a href="" class="hover:text-pink-500 transition duration-300 ">Depoimentos</a></li>
+          <li class="mb-2"><a href="" class="hover:text-pink-500 transition duration-300">Contato</a></li>
+        </ul>
+      </div>
+
+
+    </div>
+
+      <div class="">
+        <h4 class="font-semibold mb-4 text-xl">Contato</h4>
+       <div class="mb-3 text-[0.9rem]">
+        <p>Rua Exemplo, 4568</p>
+        <p>Bairro Exemplo, Cidade Exemplo</p>
+        <p>Estado, CEP 12345-678</p>
+       </div>
+        <div class="text-[0.9rem]"> 
+        <p>Segunda a Sexta: 9h - 20h</p>
+        <p>Sábado: 9h - 15h</p>
+        <p class="mb-2">Domingo: Fechado</p>
+        </div>
+
+         <p class="text-[0.9rem]">(11) 88888-8888</p>
+      </div>
+
+  </div>
+
+  <div class="text-center mt-15 py-5 px-4 max-w-6xl mx-auto font-sans ">
+  <p class="text-[0.8rem] border-t border-pink-700 py-5 pb-0">© 2025 AuraBeauty. Todos os direitos reservados.</p>
+  <p class="text-[0.8rem]">Desenvolvido por Kamily</p>
+</div>
+
+</footer>
+
+
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
